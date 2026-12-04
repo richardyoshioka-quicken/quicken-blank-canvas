@@ -1,0 +1,15 @@
+/node_modules/
+/build/
+/dist/
+/coverage/
+.idea/
+.vscode/
+.DS_Store
+__MACOSX/
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
